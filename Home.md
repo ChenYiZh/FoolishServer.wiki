@@ -21,7 +21,7 @@ Foolish Server 是基于C#的平台，快速开发搭建网络连接的服务器
 - [StackExchange.Redis](https://github.com/StackExchange/StackExchange.Redis/)
 
 ## 服务器框架结构图
-![Framework](../tree/main/Documents/Images/Framework.jpg)
+![Framework](../raw/main/Documents/Images/Framework.jpg)
 
 - Sockets层 根据Config的配置开启多组服务器
 - Action层 用于执行Socket收到的协议，根据Socket中配置进行管理
