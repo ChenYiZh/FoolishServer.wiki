@@ -66,13 +66,13 @@
 ## Unity开发
 [Example](../raw/main/Samples/Unity)
 
-1. 新建项目，新建Plugins目录，将 [FoolishClient.Framework.dll](../../raw/main/Release/FoolishClient) 以及 [FoolishGames.Common.dll](../raw/main/Release/FoolishClient) 拖入Plugins
+1. 新建项目，新建Plugins目录，将 [FoolishClient.Framework.dll](../raw/main/Release/FoolishClient) 以及 [FoolishGames.Common.dll](../raw/main/Release/FoolishClient) 拖入Plugins
 
 ![HelloWorld016](../raw/main/Documents/Images/HelloWorld016.jpg)
 
 2. 新建 MonoBehaviour 命名为 UpdateProxy，并实现 IBoss
 
-![HelloWorld017](../../raw/main/Documents/Images/HelloWorld017.jpg)
+![HelloWorld017](../raw/main/Documents/Images/HelloWorld017.jpg)
 
 3. 新建 MonoBehaviour 命名为 LogProxy，并实现 FoolishGames.Log.ILogger
 
